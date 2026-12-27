@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.getyosr/yosr-anim",
+  "title": "Yosr Anim",
+  "description": "Create, preview, and render explainer animations, including English and Arabic.",
+  "repository": {
+    "url": "https://github.com/getyosr/yosr-anim-plugin",
+    "source": "github"
+  },
+  "version": "0.5.2",
+  "websiteUrl": "https://anim.yosr.ai",
+  "icons": [
+    {
+      "src": "https://anim.yosr.ai/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "128x128"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://anim.yosr.ai/mcp"
+    }
+  ]
+}

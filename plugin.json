@@ -1,0 +1,51 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "yosr-anim",
+  "version": "0.5.2",
+  "description": "Create, preview, and render multi-scene explainer animations with Yosr Anim, including English, Arabic, landscape, and portrait videos.",
+  "author": {
+    "name": "Yosr AI",
+    "email": "support@yosr.ai",
+    "url": "https://anim.yosr.ai"
+  },
+  "homepage": "https://anim.yosr.ai",
+  "repository": "https://github.com/getyosr/yosr-anim-plugin",
+  "license": "MIT",
+  "keywords": [
+    "yosr-anim",
+    "explainer",
+    "animation",
+    "arabic",
+    "education"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Yosr Anim",
+        "shortDescription": "Explain it in any language",
+        "longDescription": "Yosr Anim turns an explanation into a short animated video. Ask for a lesson, a chart, a process, or a physics clip, in English or Arabic, and Yosr Anim validates the scene, shows preview frames, and returns a link to the rendered MP4.\n\nExplain it. Edit it. In any language.\n\nNo account or API key is required. Free videos are up to 30 seconds, carry a watermark, and expire after 48 hours. Anyone with the unlisted link can view the video and its scene, so do not submit confidential material.\n\nTry it at https://anim.yosr.ai/try. Privacy policy: https://anim.yosr.ai/privacy.",
+        "developerName": "Yosr AI",
+        "category": "Education",
+        "capabilities": [
+          "Create explainer animations",
+          "Preview frames before rendering",
+          "Render English and Arabic videos",
+          "Render landscape, portrait, and square formats"
+        ],
+        "websiteURL": "https://anim.yosr.ai",
+        "privacyPolicyURL": "https://anim.yosr.ai/privacy",
+        "defaultPrompt": [
+          "Animate the Pythagorean theorem step by step.",
+          "Make an Arabic explainer of the water cycle.",
+          "Show a grouped bar chart comparing two years."
+        ],
+        "brandColor": "#6B885D",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "publication": {
+        "release_notes": "Initial public plugin for Yosr Anim 0.5.2. Connects to the remote MCP server at https://anim.yosr.ai/mcp with no sign-in."
+      }
+    }
+  }
+}
